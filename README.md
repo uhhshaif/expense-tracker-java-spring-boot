@@ -25,9 +25,4 @@ ExpensetrackerApplication.java
 Open:
 index.html
 
-## 📸 Future Improvements
-- Edit/update expense
-- Charts (Chart.js)
-- Search & filter
-- User login system
 
